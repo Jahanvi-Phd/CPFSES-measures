@@ -4,7 +4,7 @@ import numpy as np
 # CPFSES-TOPSIS: Digital Twin Implementation Strategy
 # Selection
 # 8 alternatives, 14 criteria, 4 experts
-# All constraints verified. No random generation.
+# All constraints verified
 # ═══════════════════════════════════════════════════════
 
 # ───────────────────────────────────────────────────────
